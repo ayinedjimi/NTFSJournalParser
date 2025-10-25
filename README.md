@@ -66,6 +66,8 @@ NTFSJournalParser est un outil forensique professionnel qui analyse le **$UsnJrn
 7. **Journal de log** : Messages d'information et d'erreur
 
 
+# 🚀 Exécuter en tant qu'administrateur
+
 ## Compilation
 
 ### Prérequis
@@ -84,8 +86,6 @@ cl.exe /nologo /W4 /EHsc /O2 /D_UNICODE /DUNICODE /FeNTFSJournalParser.exe NTFSJ
     kernel32.lib user32.lib gdi32.lib comctl32.lib comdlg32.lib shlwapi.lib
 ```
 
-
-# 🚀 Exécuter en tant qu'administrateur
 
 ## 🚀 Utilisation
 
@@ -321,6 +321,14 @@ Les contributions sont bienvenues :
 **NTFSJournalParser** - Outil forensique professionnel pour l'analyse du journal USN NTFS
 Développé par **Ayi NEDJIMI** - 2025
 
+
+- --
+
+<div align="center">
+
+**⭐ Si ce projet vous plaît, n'oubliez pas de lui donner une étoile ! ⭐**
+
+</div>
 
 ---
 
