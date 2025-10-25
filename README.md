@@ -49,6 +49,8 @@ NTFSJournalParser est un outil forensique professionnel qui analyse le **$UsnJrn
 - Recherche par nom de fichier
 
 
+# 🚀 Exécuter en tant qu'administrateur
+
 ## Interface utilisateur
 
 ### Contrôles principaux
@@ -65,8 +67,6 @@ NTFSJournalParser est un outil forensique professionnel qui analyse le **$UsnJrn
    - SourceInfo (informations supplémentaires)
 7. **Journal de log** : Messages d'information et d'erreur
 
-
-# 🚀 Exécuter en tant qu'administrateur
 
 ## Compilation
 
@@ -321,6 +321,14 @@ Les contributions sont bienvenues :
 **NTFSJournalParser** - Outil forensique professionnel pour l'analyse du journal USN NTFS
 Développé par **Ayi NEDJIMI** - 2025
 
+
+- --
+
+<div align="center">
+
+**⭐ Si ce projet vous plaît, n'oubliez pas de lui donner une étoile ! ⭐**
+
+</div>
 
 - --
 
