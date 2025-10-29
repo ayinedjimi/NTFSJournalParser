@@ -5,12 +5,12 @@
 **Licence** : MIT
 **Plateforme** : Windows (Win32 GUI)
 
+# 🚀 Exécuter en tant qu'administrateur
+
 ## 📋 Description
 
 NTFSJournalParser est un outil forensique professionnel qui analyse le **$UsnJrnl** (USN Journal NTFS) pour créer une timeline complète des opérations sur le système de fichiers. Il permet de reconstituer l'historique des créations, modifications et suppressions de fichiers, essentiel pour les investigations forensiques.
 
-
-# 🚀 Exécuter en tant qu'administrateur
 
 ## ✨ Fonctionnalités principales
 
@@ -321,6 +321,14 @@ Les contributions sont bienvenues :
 **NTFSJournalParser** - Outil forensique professionnel pour l'analyse du journal USN NTFS
 Développé par **Ayi NEDJIMI** - 2025
 
+
+- --
+
+<div align="center">
+
+**⭐ Si ce projet vous plaît, n'oubliez pas de lui donner une étoile ! ⭐**
+
+</div>
 
 - --
 
